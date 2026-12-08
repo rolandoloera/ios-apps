@@ -56,12 +56,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.8.5",
-          "buildVersion": "1",
-          "date": "2026-11-19",
-          "localizedDescription": "Versión 1.8.5.",
+          "version": "1.8.6",
+          "buildVersion": "10",
+          "date": "2026-12-08",
+          "localizedDescription": "Versión 1.8.6.",
           "downloadURL": "https://raw.githubusercontent.com/rolandoloera/ios-apps/main/ipas/ScoreHide.ipa",
-          "size": 406129,
+          "size": 395164,
           "minOSVersion": "17.0"
         }
       ],
