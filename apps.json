@@ -34,12 +34,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.1.0",
-          "buildVersion": "1",
-          "date": "2026-11-23",
-          "localizedDescription": "Versión 0.1.0.",
+          "version": "0.1.1",
+          "buildVersion": "12",
+          "date": "2026-12-17",
+          "localizedDescription": "Versión 0.1.1.",
           "downloadURL": "https://raw.githubusercontent.com/rolandoloera/ios-apps/main/ipas/PlexLocal.ipa",
-          "size": 737423,
+          "size": 774598,
           "minOSVersion": "17.0"
         }
       ],
